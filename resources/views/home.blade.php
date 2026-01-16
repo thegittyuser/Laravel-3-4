@@ -72,8 +72,45 @@
         <p>Wrong Username</p>
     @endif
 
-    
-    @switch
+    <h1>switch statement</h1>
+
+    @php
+    $day = date('w');
+    @endphp
+
+@switch($day)
+    @case(0)
+        Sunday
+        @break
+
+    @case(1)
+        <p>Monday</p>
+        @break
+
+    @case(2)
+        <p>Tuesday</p>
+        @break
+
+    @case(3)
+        <p>Wednesday</p>
+        @break
+
+    @case(4)
+        <p>Thursday</p>
+        @break
+
+    @case(5)
+        <p>Friday</p>
+        @break
+
+    @case(6)
+        <p>Saturday</p>
+        @break
+
+    @default
+        <p>Unknown day</p>
+@endswitch
+
 
 
 
